@@ -88,6 +88,14 @@ CyberShield-Database-System/
     └── cybershield.sql
 ```
 
+## My Role
+- Designed and implemented the database structure.
+- Created tables and relationships.
+- Developed and tested SQL queries using MySQL Workbench.
+
+## SQL Implementation Note
+The SQL script is a reconstructed implementation based on the original project report, as the original SQL source file was lost. The reconstructed script was tested using MySQL Workbench.
+
 ## Author
 
 **Khaled Abdulwkil Alsulmi**
