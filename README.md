@@ -75,17 +75,8 @@ The project includes queries using:
 CyberShield-Database-System/
 ├── README.md
 ├── report/
-│   └── CyberShield-Original-Project-Report.pdf
 ├── screenshots/
-│   ├── tables-and-sample-data.png
-│   ├── query-execution-1.png
-│   ├── query-execution-2.png
-│   ├── query-execution-3.png
-│   ├── query-execution-4.png
-│   ├── relational-schema.png
-│   └── eer-diagram.png
 └── sql/
-    └── cybershield.sql
 ```
 
 ## My Role
